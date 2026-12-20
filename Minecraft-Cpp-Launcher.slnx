@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Minecraft-Cpp-Launcher/Minecraft-Cpp-Launcher.vcxproj" Id="4ac3242e-179e-4a41-85f2-66508a5579e7" />
+</Solution>
